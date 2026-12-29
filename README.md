@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Alexandre 👋
 
-<!--
-**devalexandreb/devalexandreb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Formado em **Análise e Desenvolvimento de Sistemas (ADS)**, com pós-graduação em Desenvolvimento Mobile e em Tecnologias para Aplicações Web. Moro em Ribeirão Preto - SP.
 
-Here are some ideas to get you started:
+Tenho experiência com desenvolvimento desktop e web, além de atuação com design gráfico para jogos mobile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+
+- **Linguagens e frameworks:** C#, ASP.NET MVC, Delphi
+- **Banco de dados:** SQL Server, Oracle, MySQL
+- **Design:** Photoshop, Illustrator, CorelDraw
+
+## 📌 Projetos em destaque
+
+- **Sistema de vendas em Delphi** — aplicação desktop de controle de vendas
+- **Site de estudos em HTML** — página de estudos e prática de desenvolvimento web
+
+## 📫 Contato
+
+- E-mail: alexandrebarbosacampos@gmail.com
