@@ -29,14 +29,6 @@ Experiência com desenvolvimento desktop e web, além de atuação com design gr
 - **Sistema de vendas em Delphi** — aplicação desktop de controle de vendas
 - **Site de estudos em HTML** — página de estudos e prática de desenvolvimento web
 
-## 📊 Estatísticas
-
-<div align="center">
-
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=devalexandreb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
-
-</div>
-
 ## 📫 Contato
 
 <div align="center">
