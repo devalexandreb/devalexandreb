@@ -36,4 +36,6 @@ Experiência com desenvolvimento desktop e web, além de atuação com design gr
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexandrebarbosacampos@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandrebweb)
 
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-6C63FF?style=for-the-badge)](https://muse.ai/s/portfolio-do-alexandre-jq6xcg50xc6xs1/PfLGB1KfxJQbhxrP36jg_TLIhAjePTaWYZ5iT4LCLA8)
 </div>
